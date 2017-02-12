@@ -1,10 +1,10 @@
 In this project I will create an automatic trading program EA(Expert Advisor) for the FOREX (foreign exchange) market.
 
-In my trading program, I’m planning to use a few indicators which will analyse currency graph trends and breakouts. Using these different indicators, the EA will decide what action to take: to buy or to sell the currency pair. Also, I will try to implement a few different trading strategies in one program.
+In my trading program, I’m planning to use a technical analysis by measuring highs and lows of the current market, for determination trends and breakouts. Using these measurements, the EA will decide what action to take: to buy or to sell the currency pair. Also, I will try to implement a few different trading strategies in one program.
 
 After creating the EA, it will be possible to test the code on previous historical data provided by brokers and choose the best settings for the EA.
 
-Also, research needs to be done to gain a better understanding of the Forex market and choosing the right broker firm with support of Metatrader 4 trading platform.
+At the end EA will be installed inside MT4 platform on amazon virtual machine to be able to trade 24 hours 5 days per week.
 
 An Expert Advisor (EA) is an automated trading system written in MQL4 programming language and is designed for operating under Metatrader 4 trading platform. The EA can be programmed to fully trade and manage all aspects of trading.
 
