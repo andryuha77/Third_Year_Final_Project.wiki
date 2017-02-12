@@ -34,3 +34,9 @@ Pip stands for Percentage in Points. Most of our currency pairs are quoted to 5 
 >  For example, if the price of the EUR/USD forex pair moved from 1.33800 to 1.33920, it is said to have climbed by 12 ‘pips’ (92-80=12).
 
 > source: http://systemsforex.weebly.com/about-fofex.html
+
+* Disclaimer statement
+
+Trading spot currencies involves substantial risk and there is always the potential for loss. Your trading results may vary. Because the risk factor is high in the foreign exchange market trading, only genuine "risk" funds should be used in such trading. If you do not have the extra capital that you can afford to lose, you should not trade in the foreign exchange market. No "safe" trading system has ever been devised, and no one can guarantee profits or freedom from loss.
+
+> source: http://www.tradingacademy.com/resources/financial-education-center/forex-risks.aspx
