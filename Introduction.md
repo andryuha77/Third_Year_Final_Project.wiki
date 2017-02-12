@@ -1,4 +1,4 @@
-In this project I will create an automatic trading program EA(Expert Advisor) for the FOREX (foreign exchange) market.
+In this project I will create an automatic trading program [EA(Expert Advisor)](https://github.com/andryuha77/Third_Year_Final_Project/wiki/What-EA-(expert-advisor)-%3F) for the [FOREX (foreign exchange)](https://github.com/andryuha77/Third_Year_Final_Project/wiki/What-is-FOREX%3F) market.
 
 In my trading program, I’m planning to use a technical analysis by measuring highs and lows of the current market, for determination trends and breakouts. Using these measurements, the EA will decide what action to take: to buy or to sell the currency pair. Also, I will try to implement a few different trading strategies in one program.
 
