@@ -1,6 +1,13 @@
+In this project I will create an automatic trading program EA(Expert Advisor) for the FOREX (foreign exchange) market.
+
+* What is Forex?
+
+
+
+
 ### Project idea for PROFESSIONAL PRACTICE IN IT.
 
-For my final project, I would like to create an automatic trading program (Expert Advisor (EA)) for the FOREX (foreign exchange) market.
+> For my final project, I would like to create an automatic trading program (Expert Advisor (EA)) for the FOREX (foreign exchange) market.
 
 In my trading program, I’m planning to use a few indicators which will analyse currency graph trends and breakouts. Using these different indicators, the EA will decide what action to take: to buy or to sell the currency pair. Also, I will try to implement a few different trading strategies in one program.
 
