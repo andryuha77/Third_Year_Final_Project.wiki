@@ -10,5 +10,5 @@ An Expert Advisor (EA) is an automated trading system written in MQL4 programmin
 
 MQL4 is a C-like language, which is one of the fastest and most functionally valuable languages in the world. Its flexibility makes it possible to thoroughly verify all parameters of Expert Advisors. This enables developers to automate almost any trading strategy. As far as its speed characteristics are concerned, MQL4 outperforms all specialized languages for trading strategies and comes second only to such high-level languages as Java and C++. This combination of wide functionality and high performance has made MQL4 the first choice of most traders. 
 * More about auto trading: www.metaquotes.net 
-* Metatrader 4 trading platform: http://www.metaquotes.net/en/metatrader4 
+* MetaTrader 4 trading platform: http://www.metaquotes.net/en/metatrader4 
 * MQL4 documentation: https://docs.mql4.com/
