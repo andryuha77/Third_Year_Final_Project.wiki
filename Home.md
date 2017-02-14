@@ -5,3 +5,4 @@
  3. [What EA (expert advisor) ?](https://github.com/andryuha77/Third_Year_Final_Project/wiki/What-EA-(expert-advisor)-%3F)
 
 1. Design
+ 2. [Trading strategy](https://github.com/andryuha77/Third_Year_Final_Project/wiki/Trading-strategy)
