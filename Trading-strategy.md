@@ -10,7 +10,7 @@ Read more: Turtle Trading: A Market Legend | Investopedia http://www.investopedi
 
 The strategy will by slightly different when applied to Forex market as it faster and more changeable then indexes. Positions will be opened only for one two days (medium intraday trading) 
 
-EA logic:
+**EA logic:**
 
 At “checkTime” measure the range of “hoursRange” hours, open position if it is broken, the condition for the opening is performed if the price broke through the range at “breakdown” points, breakdown = “daysTocheck” previous days average / breakdown. To open positions also necessary that our range (channel) does not exceed a certain level - average / channelCoefficient (type of filter). 
 
