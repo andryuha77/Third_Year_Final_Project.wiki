@@ -8,4 +8,15 @@ Turtles were taught very specifically how to implement a trend-following strateg
 
 Read more: Turtle Trading: A Market Legend | Investopedia http://www.investopedia.com/articles/trading/08/turtle-trading.asp#ixzz4YfFODRc2 
 
-The strategy will by slightly different when applied to Forex market as it faster and more changeable then indexes. Positions will be opened only for one two days (medium intraday trading)  
+The strategy will by slightly different when applied to Forex market as it faster and more changeable then indexes. Positions will be opened only for one two days (medium intraday trading) 
+
+EA logic:
+
+At “checkTime” measure the range of “hoursRange” hours, open position if it is broken, the condition for the opening is performed if the price broke through the range at “breakdown” points, breakdown = “daysTocheck” previous days average / breakdown. To open positions also necessary that our range (channel) does not exceed a certain level - average / channelCoefficient (type of filter). 
+
+Position closing Closes at “closeAll” time of the next day, or by stoploss or takeProfits , which is considered using previous days “daysToCheck”. “daysToCheck” depends on the day of the week, in which we are trying to trade.
+ If MaxTrades = 2, both set used to open positions, if = 1 then only 1 trade per day.
+
+ All operations take place only at the opening of the next hour bar, including the arrangement of stop losses and take profits.
+ 
+
