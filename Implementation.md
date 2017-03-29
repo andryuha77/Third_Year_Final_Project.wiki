@@ -12,4 +12,8 @@ The built-in debugger and code profiler make the development much easier. The de
 
 Like in any program I had to come up with number of variables for my trading strategy, many of them were added and removed during development, full list of variables and explanations for them can be found in my [mq4 file](https://github.com/andryuha77/Third_Year_Final_Project/blob/master/Andreis_Project_V1.mq4)
 
- 
+ *Functions used in program:* 
+
+* init() ,  deinit()
+
+In case the symbol or timeframe of a chart, to which the Expert Advisor is attached, changes, Expert Advisors are not loaded or unloaded.
