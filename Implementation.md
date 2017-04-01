@@ -16,4 +16,19 @@ Like in any program I had to come up with number of variables for my trading str
 
 * init() ,  deinit()
 
-In case the symbol or timeframe of a chart, to which the Expert Advisor is attached, changes, Expert Advisors are not loaded or unloaded.
+In case the symbol or time frame of a chart, to which the Expert Advisor is attached, changes, Expert Advisors are not loaded or unloaded.
+
+ * void start()
+Main function of EA which call other functions.
+
+https://book.mql4.com/programm/execution
+
+* void DefineLevels()
+
+This is one of most important functions in Expert Advisor as it defines virtual channels for trading system. Visualisation example for better understanding provided in picture below.
+
+![](https://preview.ibb.co/f5yfMF/forex.png)
+
+Two levels channels will be defined by DefineLevels() function, if price cross one level - one trading position will be opened if second level broken, second position will be opened.
+
+
