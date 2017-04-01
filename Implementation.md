@@ -33,7 +33,7 @@ Two levels channels will be defined by DefineLevels() function, if price cross o
 
 To define levels for channel I use average of High[] (Series array that contains the highest prices of each bar of the current chart ) for specific number of days.
 
-Size of profit and loos also calculated in this function by dividing 
+Size of profit and loos also calculated in this function by dividing average by Profit and Loss coefficient. 
 
 
 
