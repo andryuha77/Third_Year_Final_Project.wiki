@@ -31,4 +31,10 @@ This is one of most important functions in Expert Advisor as it defines virtual 
 
 Two levels channels will be defined by DefineLevels() function, if price cross one level - one trading position will be opened if second level broken, second position will be opened.
 
+To define levels for channel I use average of High[] (Series array that contains the highest prices of each bar of the current chart ) for specific number of days.
+
+Size of profit and loos also calculated in this function by dividing 
+
+
+
 
