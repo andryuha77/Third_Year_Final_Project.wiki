@@ -6,7 +6,7 @@ After creating the EA, it will be possible to test the code on previous historic
 
 At the end EA will be installed inside MT4 platform on amazon virtual machine to be able to trade 24 hours 5 days per week.
 
-MQL4 is a C-like language, which is one of the fastest and most functionally valuable languages in the world. Its flexibility makes it possible to thoroughly verify all parameters of Expert Advisors. This enables developers to automate almost any trading strategy. As far as its speed characteristics are concerned, MQL4 outperforms all specialized languages for trading strategies and comes second only to such high-level languages as Java and C++. This combination of wide functionality and high performance has made MQL4 the first choice of most traders. 
+EA will be written in Mql4 language. MQL4 is a C-like language, which is one of the fastest and most functionally valuable languages in the world. Its flexibility makes it possible to thoroughly verify all parameters of Expert Advisors. This enables developers to automate almost any trading strategy. As far as its speed characteristics are concerned, MQL4 outperforms all specialized languages for trading strategies and comes second only to such high-level languages as Java and C++. This combination of wide functionality and high performance has made MQL4 the first choice of most traders. 
 * More about auto trading: www.metaquotes.net 
 * MetaTrader 4 trading platform: http://www.metaquotes.net/en/metatrader4 
 * MQL4 documentation: https://docs.mql4.com/
