@@ -25,3 +25,6 @@ Two levels channels will be defined by DefineLevels() function, if price cross o
 To define levels for channel I use average of High[] (Series array that contains the highest prices of each bar of the current chart ) for specific number of days.
 
 Size of profit and loss also calculated in this function by dividing average by Profit and Loss coefficient. 
+
+* void Opening(int n)
+This function sending actual open position request to server and get called by start() function if set of conditions equal to true such as time to trade, day to trade and if actual price penetrate the channel.  
