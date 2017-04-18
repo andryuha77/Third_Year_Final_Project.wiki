@@ -29,4 +29,6 @@ To use EA it must be installed on MT4 platform which can be downloaded from [Alp
 
 1. **Change EUR/USD time frame to 1H** (expert will not work on any other timeframes)
 
+1. Make sure experts smiley face appearing in top right corner of the graph 
+
 Happy trading and remember forex is risky market don't invest funds if you can't afford to lose them.  
