@@ -9,3 +9,4 @@
  5. Implementation:
     1. [Development environment](https://github.com/andryuha77/Third_Year_Final_Project/wiki/Development-environment)
     1. [Coding design and functions explanations](https://github.com/andryuha77/Third_Year_Final_Project/wiki/Coding-design-and-functions-explanations)
+    1. [Historical backtesting and optimization](https://github.com/andryuha77/Third_Year_Final_Project/wiki/Historical-backtesting-and-optimization)
