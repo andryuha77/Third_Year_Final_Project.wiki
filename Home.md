@@ -12,5 +12,5 @@
     1. [Historical backtesting and optimization](https://github.com/andryuha77/Third_Year_Final_Project/wiki/Historical-backtesting-and-optimization)
 
 6. [How to run](https://github.com/andryuha77/Third_Year_Final_Project/wiki/How-to-run)
-7. [Presentation video](https://github.com/andryuha77/Third_Year_Final_Project/wiki/References)
+7. [Demonstration video](https://github.com/andryuha77/Third_Year_Final_Project/wiki/References)
 8. [References](https://github.com/andryuha77/Third_Year_Final_Project/wiki/References)
